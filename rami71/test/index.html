@@ -41,6 +41,11 @@ summary{cursor:pointer;color:var(--gold);font-weight:650;text-align:center;paddi
 footer{font-size:13px;margin-top:17px;display:flex;flex-wrap:wrap;justify-content:center;gap:20px}
 footer a{color:var(--muted);text-underline-offset:3px}
 @media(max-height:700px){main{padding-top:15px}.line{margin:10px 0}li{padding-bottom:14px}img{width:60px}}
+li .fallback{margin:10px 4px 0;border-left:3px solid var(--gold);padding-left:12px}
+.fallback summary{text-align:left;padding:7px 0}
+.fallback a{color:var(--gold);font-weight:700;text-underline-offset:3px;display:inline-block;padding:10px 0}
+.fallback p{padding:0;margin:3px 0}
+.fallback code{display:block;color:var(--cream);font:500 13px/1.5 system-ui,sans-serif;overflow-wrap:anywhere;user-select:all;cursor:text;margin-top:8px}
 </style>
 </head>
 <body>
@@ -55,16 +60,22 @@ footer a{color:var(--muted);text-underline-offset:3px}
 <ol>
 <li>
 <a class="go" href="https://groups.google.com/g/testeurs-rami-tounsi" target="_blank" rel="noopener noreferrer"><span>1</span>Rejoindre le groupe<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-<p>Dans Google Groupes, confirmez avec <strong>« Rejoindre le groupe »</strong>. Revenez ensuite sur cette page pour la deuxième étape.</p>
+<p>Dans Google Groupes, appuyez sur <strong>« Rejoindre le groupe »</strong> et confirmez. Revenez ici une fois membre.</p>
+<details class="fallback"><summary>« Contenu indisponible » ? Adhérer par e-mail</summary>
+<p>Avec l’adresse de votre compte Google Play, envoyez le message préparé ci-dessous à Google Groupes.</p>
+<a href="mailto:testeurs-rami-tounsi+subscribe@googlegroups.com?subject=Inscription%20au%20groupe%20Rami%20Tounsi&amp;body=Je%20souhaite%20rejoindre%20le%20groupe%20Testeurs%20Rami%20Tounsi.">Préparer l’e-mail d’inscription</a>
+<p>Ouvrez le message de confirmation de Google Groupes et suivez ses instructions. Si le lien ne fonctionne pas, répondez au message de confirmation. Vérifiez aussi vos spams.</p>
+<p>Si l’application de messagerie ne s’ouvre pas, copiez cette adresse dans Gmail.</p>
+<code>testeurs-rami-tounsi+subscribe@googlegroups.com</code></details>
 </li>
 <li>
 <a class="go" href="https://play.google.com/apps/testing/com.ferhoud.rami71" target="_blank" rel="noopener noreferrer"><span>2</span>Tester le jeu sur Google Play<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-<p>Appuyez sur <strong>« Devenir testeur »</strong>, suivez le lien de téléchargement, puis appuyez sur <strong>« Installer »</strong>.</p>
+<p>Après confirmation de votre adhésion, appuyez sur <strong>« Devenir testeur »</strong>, suivez le lien de téléchargement, puis appuyez sur <strong>« Installer »</strong>.</p>
 </li>
 </ol>
 <aside>Gardez votre inscription au groupe et au test pendant <strong>au moins 14 jours consécutifs</strong>. Jouez quelques parties à votre rythme et dites-nous ce que vous en pensez.</aside>
 <details><summary>Un souci pour rejoindre le test ?</summary>
-<p>Depuis WhatsApp, ouvrez cette page dans Chrome. Vérifiez le compte Google choisi à chaque étape. Si le test est indisponible, attendez quelques minutes et réessayez le deuxième bouton.</p>
+<p>Depuis WhatsApp, ouvrez cette page dans Chrome. Vérifiez le compte Google choisi à chaque étape. Si Google Play affiche « Application non disponible », vérifiez que vous êtes membre de « Testeurs Rami Tounsi » avec ce même compte. Réessayez ensuite le deuxième bouton un peu plus tard.</p>
 <p>Vous voyez déjà « Vous êtes testeur » ? Ouvrez directement le lien de téléchargement sur Google Play.</p></details>
 <footer><a href="mailto:ferhoud@hotmail.com?subject=Test%20Android%20Rami%20Tounsi">Donner mon avis</a><a href="../confidentialite.html">Confidentialité</a></footer>
 </main>
